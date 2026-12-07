@@ -40,6 +40,26 @@
     }
   },
   {
+    "id": "svp",
+    "name": "SVP Black Star Promos",
+    "logo": null,
+    "symbol": null,
+    "serie": {
+      "id": "sv",
+      "name": "Scarlet & Violet"
+    },
+    "releaseDate": "2023-03-31",
+    "tcgOnline": null,
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 284,
+      "normal": 48,
+      "official": 225,
+      "reverse": 1,
+      "total": 226
+    }
+  },
+  {
     "id": "sve",
     "name": "Scarlet & Violet Energy",
     "logo": null,
@@ -77,26 +97,6 @@
       "official": 198,
       "reverse": 186,
       "total": 258
-    }
-  },
-  {
-    "id": "svp",
-    "name": "SVP Black Star Promos",
-    "logo": null,
-    "symbol": null,
-    "serie": {
-      "id": "sv",
-      "name": "Scarlet & Violet"
-    },
-    "releaseDate": "2023-03-31",
-    "tcgOnline": null,
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 284,
-      "normal": 48,
-      "official": 225,
-      "reverse": 1,
-      "total": 226
     }
   },
   {
@@ -320,26 +320,6 @@
     }
   },
   {
-    "id": "A1",
-    "name": "Genetic Apex",
-    "logo": "https://assets.tcgdex.net/en/tcgp/A1/logo",
-    "symbol": "https://assets.tcgdex.net/univ/tcgp/A1/symbol",
-    "serie": {
-      "id": "tcgp",
-      "name": "Pokémon TCG Pocket"
-    },
-    "releaseDate": "2024-10-30",
-    "tcgOnline": null,
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
-      "official": 226,
-      "reverse": 0,
-      "total": 286
-    }
-  },
-  {
     "id": "P-A",
     "name": "Promos-A",
     "logo": "https://assets.tcgdex.net/en/tcgp/P-A/logo",
@@ -357,6 +337,26 @@
       "official": 0,
       "reverse": 0,
       "total": 100
+    }
+  },
+  {
+    "id": "A1",
+    "name": "Genetic Apex",
+    "logo": "https://assets.tcgdex.net/en/tcgp/A1/logo",
+    "symbol": "https://assets.tcgdex.net/univ/tcgp/A1/symbol",
+    "serie": {
+      "id": "tcgp",
+      "name": "Pokémon TCG Pocket"
+    },
+    "releaseDate": "2024-10-30",
+    "tcgOnline": null,
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 0,
+      "normal": 0,
+      "official": 226,
+      "reverse": 0,
+      "total": 286
     }
   },
   {
@@ -600,26 +600,6 @@
     }
   },
   {
-    "id": "sv10.5w",
-    "name": "White Flare",
-    "logo": "https://assets.tcgdex.net/en/sv/sv10.5w/logo",
-    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
-    "serie": {
-      "id": "sv",
-      "name": "Scarlet & Violet"
-    },
-    "releaseDate": "2025-07-17",
-    "tcgOnline": null,
-    "cardCount": {
-      "firstEd": 0,
-      "holo": 108,
-      "normal": 70,
-      "official": 86,
-      "reverse": 232,
-      "total": 173
-    }
-  },
-  {
     "id": "sv10.5b",
     "name": "Black Bolt",
     "logo": "https://assets.tcgdex.net/en/sv/sv10.5b/logo",
@@ -637,6 +617,26 @@
       "official": 86,
       "reverse": 233,
       "total": 172
+    }
+  },
+  {
+    "id": "sv10.5w",
+    "name": "White Flare",
+    "logo": "https://assets.tcgdex.net/en/sv/sv10.5w/logo",
+    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
+    "serie": {
+      "id": "sv",
+      "name": "Scarlet & Violet"
+    },
+    "releaseDate": "2025-07-17",
+    "tcgOnline": null,
+    "cardCount": {
+      "firstEd": 0,
+      "holo": 108,
+      "normal": 70,
+      "official": 86,
+      "reverse": 232,
+      "total": 173
     }
   },
   {
@@ -712,11 +712,11 @@
     "tcgOnline": null,
     "cardCount": {
       "firstEd": 0,
-      "holo": 148,
+      "holo": 157,
       "normal": 1,
       "official": 0,
       "reverse": 0,
-      "total": 112
+      "total": 119
     }
   },
   {
@@ -972,10 +972,10 @@
     "tcgOnline": null,
     "cardCount": {
       "firstEd": 0,
-      "holo": 0,
-      "normal": 0,
+      "holo": 58,
+      "normal": 83,
       "official": 103,
-      "reverse": 0,
+      "reverse": 87,
       "total": 141
     }
   }
